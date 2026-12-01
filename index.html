@@ -1,836 +1,1153 @@
 <!DOCTYPE html>
-<html lang="pt-BR" class="scroll-smooth">
+<html lang="pt-BR">
 <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Fernando Vinícius | ADS · Python · Java · Cybersecurity</title>
-    
-    <!-- SEO -->
-    <meta name="description" content="Fernando Vinícius — estudante ADS 4º semestre, pai, entregador e desenvolvedor Python/Java com mais de 10 anos de experiência em hardware. Python, Java POO, JavaScript DOM, Cybersecurity (Google), Hermes Agent CLI." />
-    <meta name="keywords" content="Fernando Vinícius, ADS, Python, Java, JavaScript, Streamlit, Pygame, Cybersecurity, Google Cybersecurity, Hermes Agent, Suporte N2, Dev Jr, Estágio TI, Anhanguera" />
-    
-    <!-- Open Graph -->
-    <meta property="og:type" content="website" />
-    <meta property="og:title" content="Fernando Vinícius | ADS · Python · Java · Cybersecurity" />
-    <meta property="og:description" content="Pai, entregador e estudante de ADS. 10+ anos em hardware. Python, Java POO, JavaScript DOM, Google Cybersecurity (em curso). Projetos reais entregues." />
-    <meta property="og:image" content="images/eu.png" />
-    
-    <!-- Favicon -->
-    <link rel="icon" type="image/png" href="images/favicon.png" />
-    
-    <!-- Tailwind CSS -->
-    <script src="https://cdn.tailwindcss.com"></script>
-    
-    <!-- Google Fonts -->
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet" />
-    
-    <!-- Font Awesome -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
-    
-    <!-- Style local -->
-    <link rel="stylesheet" href="style.css" />
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Fernando Vinícius | Desenvolvedor de Software &amp; Automação · Python · Streamlit · PostgreSQL</title>
+
+  <!-- SEO Técnico -->
+  <meta name="description" content="Portfólio de Fernando Vinícius (São Paulo - SP) — Desenvolvedor de Software & Automação especializado em Python, Streamlit, PostgreSQL/Supabase e IA Aplicada. Criador do Sistemix OS e Solucell SP." />
+  <meta name="keywords" content="Fernando Vinícius, Desenvolvedor Python, Streamlit, PostgreSQL, Supabase, Automação, IA Aplicada, Sistemix OS, Solucell SP, ADS, Desenvolvedor Júnior, Estágio TI, São Paulo" />
+  <meta name="author" content="Fernando Vinícius da Silva" />
+  <meta name="robots" content="index, follow" />
+  <meta name="theme-color" content="#06090f" />
+  <link rel="canonical" href="https://fernando-vinicius.vercel.app/" />
+
+  <!-- Open Graph / LinkedIn / WhatsApp -->
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="pt_BR" />
+  <meta property="og:url" content="https://fernando-vinicius.vercel.app/" />
+  <meta property="og:title" content="Fernando Vinícius | Desenvolvedor de Software & Automação" />
+  <meta property="og:description" content="Python • Streamlit • PostgreSQL/Supabase • IA Aplicada. Sistemas SaaS em produção, automações e engenharia de software orientada a problemas reais." />
+  <meta property="og:image" content="https://fernando-vinicius.vercel.app/images/eu-og.jpg" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Fernando Vinícius | Desenvolvedor de Software & Automação" />
+  <meta name="twitter:description" content="Python • Streamlit • PostgreSQL/Supabase • IA Aplicada. Conheça o Sistemix OS e projetos reais em produção." />
+  <meta name="twitter:image" content="https://fernando-vinicius.vercel.app/images/eu-og.jpg" />
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="images/favicon.svg" />
+  <link rel="alternate icon" type="image/png" href="images/favicon.png" />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+  <!-- Design System Local -->
+  <link rel="stylesheet" href="style.css" />
+
+  <!-- Dados Estruturados (Schema.org) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Fernando Vinícius da Silva",
+    "jobTitle": "Desenvolvedor de Software & Automação",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "São Paulo",
+      "addressRegion": "SP",
+      "addressCountry": "BR"
+    },
+    "email": "mailto:fv050795@gmail.com",
+    "url": "https://fernando-vinicius.vercel.app/",
+    "sameAs": [
+      "https://github.com/fviniciussilva",
+      "https://www.linkedin.com/in/fernando-vinicius-/",
+      "https://solucellsp.com.br"
+    ],
+    "knowsAbout": ["Python", "Streamlit", "PostgreSQL", "Supabase", "SQL", "Java", "JavaScript", "Linux", "Automação", "Inteligência Artificial"]
+  }
+  </script>
 </head>
 
-<body class="antialiased bg-[#07090e] text-slate-100 leading-relaxed">
+<body>
+  <a href="#conteudo-principal" class="skip-link">Pular para o conteúdo principal</a>
 
-    <!-- ============================================================
-         HEADER / NAVBAR FIXA
-         ============================================================ -->
-    <header class="fixed top-0 left-0 right-0 z-50 px-3 sm:px-4 py-3 sm:py-4">
-        <nav class="max-w-6xl mx-auto glass rounded-2xl px-5 sm:px-6 py-3.5 flex justify-between items-center shadow-2xl border border-sky-500/20 bg-[#11141f]/90 backdrop-blur-md">
-            <!-- Logo -->
-            <a href="#" class="text-xl font-bold tracking-tighter gradient-text font-mono">
-                FV.DEV
+  <!-- =====================================================================
+       HEADER / NAVBAR FIXA
+       ===================================================================== -->
+  <header id="site-header" class="site-header">
+    <div class="container">
+      <nav class="nav-bar" aria-label="Navegação principal">
+        <a href="#sobre" id="nav-brand-link" class="brand-logo">
+          <span class="brand-mark" aria-hidden="true">FV</span>
+          <span>fernando<span class="brand-dot">.dev</span></span>
+        </a>
+
+        <ul id="nav-menu" class="nav-links">
+          <li><a href="#sobre" class="nav-link active">Sobre</a></li>
+          <li><a href="#entregas" class="nav-link">O que Entrego</a></li>
+          <li><a href="#projetos" class="nav-link">Projetos</a></li>
+          <li><a href="#habilidades" class="nav-link">Tech Stack</a></li>
+          <li><a href="#formacao" class="nav-link">Formação</a></li>
+          <li><a href="#contato" class="nav-link">Contato</a></li>
+        </ul>
+
+        <div class="nav-actions">
+          <a href="curriculo_fernando.pdf" download id="nav-cv-btn" class="btn btn-secondary btn-sm btn-nav-cv">
+            <i class="fa-solid fa-file-arrow-down" aria-hidden="true"></i>
+            <span>Baixar CV</span>
+          </a>
+          <a href="#contato" id="nav-contact-btn" class="btn btn-primary btn-sm btn-nav-contact">
+            <span>Falar Comigo</span>
+            <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+          </a>
+          <button
+            type="button"
+            id="nav-toggle-btn"
+            class="menu-toggle"
+            aria-label="Abrir menu de navegação"
+            aria-expanded="false"
+            aria-controls="nav-menu"
+          >
+            <i class="fa-solid fa-bars" aria-hidden="true"></i>
+          </button>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <!-- =====================================================================
+       CONTEÚDO PRINCIPAL
+       ===================================================================== -->
+  <main id="conteudo-principal">
+
+    <!-- ===================================================================
+         HERO — POSICIONAMENTO PROFISSIONAL & CONVERSÃO RÁPIDA
+         =================================================================== -->
+    <section id="sobre" class="hero-section">
+      <div class="container">
+        <div class="hero-grid">
+
+          <!-- Coluna Esquerda: Apresentação Executiva -->
+          <div class="hero-content reveal is-visible">
+            <div class="hero-meta">
+              <span class="hero-location">
+                <i class="fa-solid fa-location-dot" aria-hidden="true"></i>
+                São Paulo - SP
+              </span>
+              <span class="meta-sep" aria-hidden="true">•</span>
+              <span>ADS 4º Semestre</span>
+              <span class="meta-sep" aria-hidden="true">•</span>
+              <span>Aberto a Dev Jr, Automação, Suporte N2 &amp; Freelance</span>
+            </div>
+
+            <h1 class="hero-title">Fernando Vinícius</h1>
+
+            <p class="hero-role">
+              Desenvolvedor de Software &amp; Automação
+              <span class="role-divider">|</span>
+              Python • Streamlit • PostgreSQL • IA Aplicada
+            </p>
+
+            <p class="hero-bio">
+              Estudante de <strong>Análise e Desenvolvimento de Sistemas (ADS — 4º semestre)</strong>
+              unindo mais de <strong>10 anos de experiência prática</strong> em diagnóstico técnico,
+              sistemas e software com desenvolvimento moderno em <strong>Python</strong>, bancos de dados
+              relacionais (<strong>PostgreSQL / Supabase</strong>), automações e agentes de
+              <strong>Inteligência Artificial</strong>. Foco em construir sistemas reais que resolvem
+              problemas operacionais desde o primeiro dia.
+            </p>
+
+            <!-- CTAs Principais -->
+            <div class="hero-ctas">
+              <a href="#projetos" id="hero-cta-projects" class="btn btn-primary">
+                <i class="fa-solid fa-layer-group" aria-hidden="true"></i>
+                <span>Ver Projetos em Produção</span>
+              </a>
+              <a href="https://wa.me/5511939432371?text=Ol%C3%A1%20Fernando!%20Vi%20seu%20portf%C3%B3lio%20e%20gostaria%20de%20conversar." target="_blank" rel="noopener noreferrer" id="hero-cta-whatsapp" class="btn btn-whatsapp">
+                <i class="fa-brands fa-whatsapp" aria-hidden="true"></i>
+                <span>Contato Direto (WhatsApp)</span>
+              </a>
+              <a href="curriculo_fernando.pdf" download id="hero-cta-cv" class="btn btn-secondary">
+                <i class="fa-solid fa-file-arrow-down" aria-hidden="true"></i>
+                <span>Baixar CV</span>
+              </a>
+            </div>
+
+            <!-- Barra de Ação Rápida (LinkedIn, GitHub, Copiar E-mail) -->
+            <div class="quick-links-bar" aria-label="Links rápidos e contato">
+              <a href="https://www.linkedin.com/in/fernando-vinicius-/" target="_blank" rel="noopener noreferrer" id="hero-link-linkedin" class="quick-chip">
+                <i class="fa-brands fa-linkedin-in" aria-hidden="true"></i>
+                <span>LinkedIn</span>
+              </a>
+              <a href="https://github.com/fviniciussilva" target="_blank" rel="noopener noreferrer" id="hero-link-github" class="quick-chip">
+                <i class="fa-brands fa-github" aria-hidden="true"></i>
+                <span>github.com/fviniciussilva</span>
+              </a>
+              <button
+                type="button"
+                id="hero-copy-email-btn"
+                class="quick-chip js-copy-email"
+                data-email="fv050795@gmail.com"
+                aria-label="Copiar endereço de e-mail fv050795@gmail.com"
+              >
+                <i class="fa-regular fa-copy" aria-hidden="true"></i>
+                <span class="js-copy-label">Copiar E-mail (fv050795@gmail.com)</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Coluna Direita: Retrato & Indicadores de Produção -->
+          <div class="hero-visual reveal is-visible">
+            <aside class="glass-card profile-card" aria-label="Resumo técnico de Fernando Vinícius">
+              <div class="profile-photo-wrap">
+                <picture>
+                  <source srcset="images/eu.webp" type="image/webp" />
+                  <img
+                    src="images/eu.png"
+                    alt="Retrato profissional de Fernando Vinícius, Desenvolvedor de Software e Automação em São Paulo"
+                    width="500"
+                    height="500"
+                    loading="eager"
+                    fetchpriority="high"
+                  />
+                </picture>
+              </div>
+
+              <div class="profile-caption">
+                <div>
+                  <p class="profile-caption-name">Fernando Vinícius</p>
+                  <p class="profile-caption-sub">Python · SaaS · Automação</p>
+                </div>
+                <span class="profile-status">
+                  <span class="status-dot" aria-hidden="true"></span>
+                  Disponível
+                </span>
+              </div>
+
+              <div class="profile-metrics">
+                <div class="metric-box">
+                  <p class="metric-value">10+ Anos</p>
+                  <p class="metric-label">Diagnóstico &amp; Sistemas</p>
+                </div>
+                <div class="metric-box">
+                  <p class="metric-value">SaaS Live</p>
+                  <p class="metric-label">Sistemix OS + Supabase</p>
+                </div>
+                <div class="metric-box">
+                  <p class="metric-value">ADS 4º Sem.</p>
+                  <p class="metric-label">Anhanguera · SP</p>
+                </div>
+                <div class="metric-box">
+                  <p class="metric-value">Python &amp; SQL</p>
+                  <p class="metric-label">Stack Principal + IA</p>
+                </div>
+              </div>
+            </aside>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         SEÇÃO 1: O QUE EU ENTREGO (RECRUTADORES & FREELANCE)
+         =================================================================== -->
+    <section id="entregas" class="section section-divider">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Proposta de Valor</span>
+          <h2 class="section-title">O que eu entrego na prática</h2>
+          <p class="section-subtitle">
+            Capacidade técnica orientada a resultado operacional — pronta para agregar em times de
+            engenharia/TI (Estágio, Dev Júnior, Automação, Suporte N2) ou em demandas sob medida.
+          </p>
+        </div>
+
+        <div class="deliverables-grid">
+          <!-- Entrega 1 -->
+          <article class="glass-card glass-card-interactive deliverable-card reveal">
+            <div class="deliverable-top">
+              <div class="icon-box" aria-hidden="true">
+                <i class="fa-solid fa-cubes"></i>
+              </div>
+              <span class="audience-tag">Produto &amp; Back-End</span>
+            </div>
+            <h3 class="deliverable-title">Sistemas Web, Dashboards &amp; SaaS em Python</h3>
+            <p class="deliverable-desc">
+              Desenvolvimento ponta a ponta de aplicações com <strong>Python, Streamlit e PostgreSQL (Supabase)</strong>:
+              autenticação de usuários, isolamento multi-tenant via Row Level Security (RLS), regras financeiras,
+              relatórios e deploy em nuvem.
+            </p>
+          </article>
+
+          <!-- Entrega 2 -->
+          <article class="glass-card glass-card-interactive deliverable-card reveal">
+            <div class="deliverable-top">
+              <div class="icon-box icon-box-emerald" aria-hidden="true">
+                <i class="fa-solid fa-bolt"></i>
+              </div>
+              <span class="audience-tag">Automação &amp; IA</span>
+            </div>
+            <h3 class="deliverable-title">Automação de Fluxos, APIs &amp; Agentes de IA</h3>
+            <p class="deliverable-desc">
+              Eliminação de tarefas repetitivas com scripts Python, processamento de planilhas
+              (<strong>Pandas / OpenPyXL</strong>), APIs REST (FastAPI), bots de atendimento integrados ao
+              WhatsApp e orquestração de LLMs / agentes via CLI.
+            </p>
+          </article>
+
+          <!-- Entrega 3 -->
+          <article class="glass-card glass-card-interactive deliverable-card reveal">
+            <div class="deliverable-top">
+              <div class="icon-box" aria-hidden="true">
+                <i class="fa-solid fa-terminal"></i>
+              </div>
+              <span class="audience-tag">TI, Sistemas &amp; N2</span>
+            </div>
+            <h3 class="deliverable-title">Diagnóstico Crítico, Sistemas &amp; Suporte N2</h3>
+            <p class="deliverable-desc">
+              Vivência consolidada de mais de 10 anos investigando falhas complexas de software, recuperação
+              de sistemas móveis, acesso remoto seguro, terminal Linux/VMs, análise de rede e atendimento
+              técnico sob pressão com comunicação clara.
+            </p>
+          </article>
+
+          <!-- Entrega 4 -->
+          <article class="glass-card glass-card-interactive deliverable-card reveal">
+            <div class="deliverable-top">
+              <div class="icon-box icon-box-emerald" aria-hidden="true">
+                <i class="fa-solid fa-rocket"></i>
+              </div>
+              <span class="audience-tag">Freelance &amp; Negócios</span>
+            </div>
+            <h3 class="deliverable-title">Plataformas Comerciais &amp; Soluções Sob Medida</h3>
+            <p class="deliverable-desc">
+              Criação de páginas web rápidas e responsivas com SEO técnico, configuração de domínio próprio
+              (Vercel / Registro.br), funis diretos de conversão e ferramentas internas personalizadas para
+              pequenas e médias operações.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         SEÇÃO 2: VITRINE DE PROJETOS (FOCO EM PRODUÇÃO REAL)
+         =================================================================== -->
+    <section id="projetos" class="section section-divider">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Engenharia em Produção</span>
+          <h2 class="section-title">Projetos em Destaque</h2>
+          <p class="section-subtitle">
+            Softwares reais projetados, versionados e publicados em produção — com banco de dados em nuvem,
+            regras de negócio ativas e demonstração aberta para teste imediato.
+          </p>
+        </div>
+
+        <div class="projects-stack">
+
+          <!-- =============================================================
+               PROJETO DESTAQUE #1 (PRINCIPAL): SISTEMIX OS
+               ============================================================= -->
+          <article class="glass-card featured-project reveal" aria-labelledby="title-sistemix-os">
+            <div class="featured-grid">
+
+              <!-- Detalhes do Produto -->
+              <div>
+                <span class="project-kicker">
+                  <i class="fa-solid fa-star" aria-hidden="true"></i>
+                  Projeto Destaque #1 · SaaS em Produção · White Label
+                </span>
+
+                <h3 id="title-sistemix-os" class="project-title-lg">
+                  Sistemix OS — Gestão SaaS &amp; Precificação Inteligente
+                </h3>
+
+                <p class="project-desc">
+                  Plataforma SaaS e dashboard operacional para assistências técnicas e operações de serviços de
+                  software. Reúne <strong>cálculo inteligente de margem, mão de obra e taxas</strong>, controle em
+                  tempo real de ordens de serviço (OS), histórico financeiro exportável,
+                  <strong>Modo Demonstração interativo em 1 clique</strong> e arquitetura multi-tenant
+                  <strong>White Label</strong> com isolamento via Row Level Security (RLS).
+                </p>
+
+                <!-- Funcionalidades-Chave -->
+                <div class="feature-highlights">
+                  <div class="feature-item">
+                    <i class="fa-solid fa-calculator" aria-hidden="true"></i>
+                    <span>Cálculo automático de margem, mão de obra e taxas</span>
+                  </div>
+                  <div class="feature-item">
+                    <i class="fa-solid fa-shield-halved" aria-hidden="true"></i>
+                    <span>PostgreSQL (Supabase) + Auth Google &amp; RLS</span>
+                  </div>
+                  <div class="feature-item">
+                    <i class="fa-solid fa-clipboard-list" aria-hidden="true"></i>
+                    <span>Fila de OS ativa, checklist e histórico financeiro</span>
+                  </div>
+                  <div class="feature-item">
+                    <i class="fa-solid fa-layer-group" aria-hidden="true"></i>
+                    <span>Modo Demo instantâneo &amp; arquitetura White Label</span>
+                  </div>
+                </div>
+
+                <!-- Stack Badges -->
+                <div class="badge-list" aria-label="Tecnologias do Sistemix OS">
+                  <span class="tech-pill tech-pill-cyan"><i class="fa-brands fa-python" aria-hidden="true"></i> Python</span>
+                  <span class="tech-pill tech-pill-emerald"><i class="fa-solid fa-chart-pie" aria-hidden="true"></i> Streamlit</span>
+                  <span class="tech-pill tech-pill-emerald"><i class="fa-solid fa-database" aria-hidden="true"></i> Supabase (PostgreSQL)</span>
+                  <span class="tech-pill"><i class="fa-solid fa-table" aria-hidden="true"></i> Pandas / OpenPyXL</span>
+                  <span class="tech-pill"><i class="fa-brands fa-git-alt" aria-hidden="true"></i> Git / GitHub</span>
+                </div>
+
+                <!-- Botões de Ação Claros -->
+                <div class="project-actions">
+                  <a
+                    href="https://sistemix.streamlit.app/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    id="sistemix-demo-btn"
+                    class="btn btn-primary"
+                  >
+                    <i class="fa-solid fa-play" aria-hidden="true"></i>
+                    <span>Testar ao Vivo (Modo Demo)</span>
+                  </a>
+                  <a
+                    href="https://github.com/fviniciussilva/assistencia-tecnica"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    id="sistemix-repo-btn"
+                    class="btn btn-secondary"
+                  >
+                    <i class="fa-brands fa-github" aria-hidden="true"></i>
+                    <span>Ver Código no GitHub</span>
+                  </a>
+                </div>
+              </div>
+
+              <!-- Preview Interativo Dark Mode (Pronto também para Vídeo/Imagem caso deseje substituir) -->
+              <div>
+                <!--
+                  OPCIONAL — PARA USAR VÍDEO OU SCREENSHOT PRÓPRIO NO FUTURO:
+                  Basta substituir a <div class="saas-mockup"> abaixo por:
+                  <video src="images/sistemix-demo.mp4" autoplay loop muted playsinline class="saas-mockup"></video>
+                -->
+                <div class="saas-mockup" role="region" aria-label="Prévia interativa da interface Dark Mode do Sistemix OS">
+                  <div class="mockup-topbar">
+                    <div class="window-dots" aria-hidden="true">
+                      <span></span><span></span><span></span>
+                    </div>
+                    <span class="mockup-url">sistemix.streamlit.app · White Label SaaS</span>
+                    <span class="mockup-demo-tag">MODO DEMO</span>
+                  </div>
+
+                  <!-- Abas Interativas do Preview -->
+                  <div class="mockup-tabs" role="tablist" aria-label="Módulos do Sistemix OS">
+                    <button
+                      type="button"
+                      role="tab"
+                      id="tab-btn-margem"
+                      aria-selected="true"
+                      aria-controls="tab-panel-margem"
+                      class="mockup-tab is-active"
+                      data-tab-target="tab-panel-margem"
+                    >
+                      1. Margem &amp; Preço
+                    </button>
+                    <button
+                      type="button"
+                      role="tab"
+                      id="tab-btn-os"
+                      aria-selected="false"
+                      aria-controls="tab-panel-os"
+                      class="mockup-tab"
+                      data-tab-target="tab-panel-os"
+                    >
+                      2. Ordens de Serviço
+                    </button>
+                    <button
+                      type="button"
+                      role="tab"
+                      id="tab-btn-fin"
+                      aria-selected="false"
+                      aria-controls="tab-panel-fin"
+                      class="mockup-tab"
+                      data-tab-target="tab-panel-fin"
+                    >
+                      3. Financeiro &amp; RLS
+                    </button>
+                  </div>
+
+                  <div class="mockup-body">
+                    <!-- Painel 1: Calculadora Inteligente -->
+                    <div id="tab-panel-margem" role="tabpanel" aria-labelledby="tab-btn-margem" class="mockup-panel is-active">
+                      <div class="saas-kpi-row">
+                        <div class="saas-kpi">
+                          <span class="saas-kpi-label">Custo Base + Taxa</span>
+                          <span class="saas-kpi-val">R$ 84,50</span>
+                        </div>
+                        <div class="saas-kpi">
+                          <span class="saas-kpi-label">Mão de Obra / Margem</span>
+                          <span class="saas-kpi-val cyan">+ R$ 155,50</span>
+                        </div>
+                        <div class="saas-kpi">
+                          <span class="saas-kpi-label">Valor Final Sugerido</span>
+                          <span class="saas-kpi-val emerald">R$ 240,00</span>
+                        </div>
+                      </div>
+                      <div class="saas-list">
+                        <div class="saas-row">
+                          <div>
+                            <p class="saas-row-title">Modo Balcão Ativo (Custos Ocultos)</p>
+                            <p class="saas-row-meta">Repasse automático de taxa de cartão · Orçamento 1-clique</p>
+                          </div>
+                          <span class="saas-status-pill pill-ready">WhatsApp API</span>
+                        </div>
+                        <div class="saas-row">
+                          <div>
+                            <p class="saas-row-title">Catálogo Multi-Fornecedor (.CSV / .XLSX)</p>
+                            <p class="saas-row-meta">Importação e mesclagem via Pandas &amp; OpenPyXL</p>
+                          </div>
+                          <span class="saas-status-pill pill-progress">Sincronizado</span>
+                        </div>
+                      </div>
+                    </div>
+
+                    <!-- Painel 2: Fila de OS -->
+                    <div id="tab-panel-os" role="tabpanel" aria-labelledby="tab-btn-os" class="mockup-panel">
+                      <div class="saas-kpi-row">
+                        <div class="saas-kpi">
+                          <span class="saas-kpi-label">OS em Triagem</span>
+                          <span class="saas-kpi-val cyan">04 Ativas</span>
+                        </div>
+                        <div class="saas-kpi">
+                          <span class="saas-kpi-label">Aguardando Retirada</span>
+                          <span class="saas-kpi-val emerald">02 Prontas</span>
+                        </div>
+                        <div class="saas-kpi">
+                          <span class="saas-kpi-label">SLA Médio</span>
+                          <span class="saas-kpi-val">1h 45m</span>
+                        </div>
+                      </div>
+                      <div class="saas-list">
+                        <div class="saas-row">
+                          <div>
+                            <p class="saas-row-title">OS #1048 · Recuperação de Sistema / Bootloop</p>
+                            <p class="saas-row-meta">Checklist assinado · Notificação automática</p>
+                          </div>
+                          <span class="saas-status-pill pill-ready">Concluída</span>
+                        </div>
+                        <div class="saas-row">
+                          <div>
+                            <p class="saas-row-title">OS #1049 · Desbloqueio &amp; Reinstalação Firmware</p>
+                            <p class="saas-row-meta">Diagnóstico via software em execução</p>
+                          </div>
+                          <span class="saas-status-pill pill-progress">Em Andamento</span>
+                        </div>
+                      </div>
+                    </div>
+
+                    <!-- Painel 3: Financeiro & Multi-tenant -->
+                    <div id="tab-panel-fin" role="tabpanel" aria-labelledby="tab-btn-fin" class="mockup-panel">
+                      <div class="saas-kpi-row">
+                        <div class="saas-kpi">
+                          <span class="saas-kpi-label">Isolamento Tenant</span>
+                          <span class="saas-kpi-val emerald">RLS Ativo</span>
+                        </div>
+                        <div class="saas-kpi">
+                          <span class="saas-kpi-label">Margem Líquida Mês</span>
+                          <span class="saas-kpi-val cyan">64.8%</span>
+                        </div>
+                        <div class="saas-kpi">
+                          <span class="saas-kpi-label">Exportação Contábil</span>
+                          <span class="saas-kpi-val">.CSV / SQL</span>
+                        </div>
+                      </div>
+                      <div class="saas-list">
+                        <div class="saas-row">
+                          <div>
+                            <p class="saas-row-title">Row Level Security (PostgreSQL / Supabase)</p>
+                            <p class="saas-row-meta">Cada operação acessa exclusivamente seu próprio banco e marca</p>
+                          </div>
+                          <span class="saas-status-pill pill-ready">Protegido</span>
+                        </div>
+                        <div class="saas-row">
+                          <div>
+                            <p class="saas-row-title">Histórico Auditável de Atendimentos</p>
+                            <p class="saas-row-meta">Filtro por período, ticket médio e lucro líquido real</p>
+                          </div>
+                          <span class="saas-status-pill pill-progress">White Label</span>
+                        </div>
+                      </div>
+                    </div>
+
+                    <div class="mockup-footer-note">
+                      <span><i class="fa-solid fa-circle-info" aria-hidden="true"></i> Clique nas abas acima para inspecionar os módulos</span>
+                      <span>Supabase · Streamlit Cloud</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+            </div>
+          </article>
+
+          <!-- =============================================================
+               PROJETO PRINCIPAL #2: SOLUCELL SP
+               ============================================================= -->
+          <article class="glass-card glass-card-interactive primary-second-card reveal" aria-labelledby="title-solucell-sp">
+            <div>
+              <span class="project-kicker">
+                <i class="fa-solid fa-microchip" aria-hidden="true"></i>
+                Projeto Principal #2 · Engenharia de Software Móvel &amp; Ecossistema Web
+              </span>
+
+              <h3 id="title-solucell-sp" class="project-title-lg">
+                Solucell SP
+              </h3>
+
+              <p class="project-desc">
+                Ecossistema digital e plataforma web voltada exclusivamente para
+                <strong>engenharia de software móvel, desbloqueio, recuperação avançada de sistemas</strong>
+                e futuros treinamentos técnicos especializados. Combina landing page de alta conversão em domínio
+                próprio (<strong>solucellsp.com.br</strong>), triagem automatizada de atendimento e integração
+                direta com o bot de assistência técnica.
+              </p>
+
+              <div class="badge-list" aria-label="Tecnologias do projeto Solucell SP">
+                <span class="tech-pill tech-pill-cyan"><i class="fa-brands fa-python" aria-hidden="true"></i> Python</span>
+                <span class="tech-pill tech-pill-emerald"><i class="fa-solid fa-bolt" aria-hidden="true"></i> Streamlit</span>
+                <span class="tech-pill"><i class="fa-brands fa-html5" aria-hidden="true"></i> HTML5</span>
+                <span class="tech-pill"><i class="fa-brands fa-css3-alt" aria-hidden="true"></i> CSS3</span>
+                <span class="tech-pill"><i class="fa-brands fa-js" aria-hidden="true"></i> JavaScript</span>
+                <span class="tech-pill"><i class="fa-solid fa-globe" aria-hidden="true"></i> Vercel / Registro.br</span>
+              </div>
+
+              <div class="project-actions">
+                <a
+                  href="https://solucellsp.com.br"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  id="solucell-site-btn"
+                  class="btn btn-primary"
+                >
+                  <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
+                  <span>Acessar solucellsp.com.br</span>
+                </a>
+                <a
+                  href="https://github.com/fviniciussilva/assistencia-tecnica"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  id="solucell-repo-btn"
+                  class="btn btn-secondary"
+                >
+                  <i class="fa-brands fa-github" aria-hidden="true"></i>
+                  <span>Repositório no GitHub</span>
+                </a>
+              </div>
+            </div>
+
+            <!-- Representação Técnica da Plataforma -->
+            <div class="software-preview-box" aria-label="Arquitetura do ecossistema Solucell SP">
+              <div class="terminal-header">
+                <div class="window-dots" aria-hidden="true">
+                  <span></span><span></span><span></span>
+                </div>
+                <span>solucellsp.com.br · Software Lab</span>
+              </div>
+              <div class="terminal-lines">
+                <p><span class="cmd-prompt">$</span> <span class="cmd-cyan">solucell --status</span></p>
+                <p class="cmd-muted"># Foco 100% em soluções lógicas e remotas</p>
+                <p>✓ Recuperação de Firmware &amp; Unbrick</p>
+                <p>✓ Desbloqueio &amp; Diagnóstico Remoto</p>
+                <p>✓ Funil Automatizado de Triagem Técnica</p>
+                <p>✓ Base para Futuros Treinamentos Técnicos</p>
+                <p><span class="cmd-prompt">→</span> Domínio ativo: <span class="cmd-cyan">https://solucellsp.com.br</span></p>
+              </div>
+            </div>
+          </article>
+
+          <!-- =============================================================
+               OUTROS PROJETOS RELEVANTES EM PRODUÇÃO & LABORATÓRIO
+               ============================================================= -->
+          <h3 class="more-projects-heading reveal">Outros Projetos Técnicos &amp; Open Source</h3>
+
+          <div class="projects-grid">
+            <!-- CyberShield -->
+            <article class="glass-card glass-card-interactive project-card reveal">
+              <div>
+                <div class="project-card-top">
+                  <div class="icon-box icon-box-emerald" aria-hidden="true">
+                    <i class="fa-solid fa-user-shield"></i>
+                  </div>
+                  <span class="audience-tag">Segurança · Redes · Linux</span>
+                </div>
+                <h4 class="project-card-title">CyberShield — Guia Interativo de Cibersegurança</h4>
+                <p class="project-card-text">
+                  Plataforma educacional interativa publicada na Vercel abordando fundamentos de Segurança da
+                  Informação (CIA Triad), protocolos de redes, Linux/WSL, automação de segurança com Python/Bash
+                  e vulnerabilidades OWASP Top 10.
+                </p>
+                <div class="badge-list">
+                  <span class="tech-pill">Cybersecurity</span>
+                  <span class="tech-pill">Linux &amp; Redes</span>
+                  <span class="tech-pill">HTML/CSS/JS</span>
+                  <span class="tech-pill">Vercel</span>
+                </div>
+              </div>
+              <div class="project-card-links">
+                <a href="https://estudo-cybersecurity.vercel.app" target="_blank" rel="noopener noreferrer" id="cybershield-live-link" class="link-inline">
+                  <span>Acessar Plataforma</span>
+                  <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
+                </a>
+                <a href="https://github.com/fviniciussilva/estudos-auto-didata" target="_blank" rel="noopener noreferrer" id="cybershield-repo-link" class="link-inline">
+                  <i class="fa-brands fa-github" aria-hidden="true"></i>
+                  <span>Código no GitHub</span>
+                </a>
+              </div>
+            </article>
+
+            <!-- Mobile Diagnostics API -->
+            <article class="glass-card glass-card-interactive project-card reveal">
+              <div>
+                <div class="project-card-top">
+                  <div class="icon-box" aria-hidden="true">
+                    <i class="fa-solid fa-server"></i>
+                  </div>
+                  <span class="audience-tag">API REST · Async · Docker</span>
+                </div>
+                <h4 class="project-card-title">Mobile Diagnostics API (FastAPI + PostgreSQL)</h4>
+                <p class="project-card-text">
+                  Serviço back-end RESTful com SQLAlchemy 2.0 assíncrono, migrações Alembic e Docker para diagnóstico
+                  automatizado de dispositivos Android (ADB) e iOS (libimobiledevice), validação algorítmica de IMEI
+                  (Luhn) e tarefas em background.
+                </p>
+                <div class="badge-list">
+                  <span class="tech-pill">Python</span>
+                  <span class="tech-pill">FastAPI</span>
+                  <span class="tech-pill">PostgreSQL</span>
+                  <span class="tech-pill">Docker</span>
+                </div>
+              </div>
+              <div class="project-card-links">
+                <a href="https://github.com/fviniciussilva/mobile-diagnostics-api" target="_blank" rel="noopener noreferrer" id="diagnostics-api-repo-link" class="link-inline">
+                  <i class="fa-brands fa-github" aria-hidden="true"></i>
+                  <span>Ver Arquitetura no GitHub</span>
+                </a>
+              </div>
+            </article>
+
+            <!-- Agente Autônomo CLI -->
+            <article class="glass-card glass-card-interactive project-card reveal">
+              <div>
+                <div class="project-card-top">
+                  <div class="icon-box icon-box-emerald" aria-hidden="true">
+                    <i class="fa-solid fa-robot"></i>
+                  </div>
+                  <span class="audience-tag">IA Aplicada · CLI · LLMs</span>
+                </div>
+                <h4 class="project-card-title">Agente Autônomo CLI com Hermes &amp; LLMs</h4>
+                <p class="project-card-text">
+                  Estruturação e documentação prática de assistente autônomo de linha de comando integrando
+                  Hermes Agent com modelos locais (Ollama) e em nuvem (OpenRouter) para execução de scripts,
+                  manipulação de arquivos e produtividade em engenharia.
+                </p>
+                <div class="badge-list">
+                  <span class="tech-pill">Hermes Agent</span>
+                  <span class="tech-pill">Ollama / OpenRouter</span>
+                  <span class="tech-pill">Python CLI</span>
+                  <span class="tech-pill">Linux</span>
+                </div>
+              </div>
+              <div class="project-card-links">
+                <a href="https://github.com/fviniciussilva/agente-aut-nomo-CLI" target="_blank" rel="noopener noreferrer" id="cli-agent-repo-link" class="link-inline">
+                  <i class="fa-brands fa-github" aria-hidden="true"></i>
+                  <span>Ver Guia &amp; Repositório</span>
+                </a>
+              </div>
+            </article>
+
+            <!-- MotoFlex UI/UX & Jogos Python -->
+            <article class="glass-card glass-card-interactive project-card reveal">
+              <div>
+                <div class="project-card-top">
+                  <div class="icon-box" aria-hidden="true">
+                    <i class="fa-solid fa-compass-drafting"></i>
+                  </div>
+                  <span class="audience-tag">Produto · POO · UI/UX</span>
+                </div>
+                <h4 class="project-card-title">MotoFlex UI/UX &amp; Jogos 2D em Python (POO)</h4>
+                <p class="project-card-text">
+                  Protótipo interativo de alta fidelidade no Figma para logística urbana (MotoFlex) e projetos
+                  de Programação Orientada a Objetos em Python/Pygame com máquina de estados, colisão e integração
+                  física com joystick USB.
+                </p>
+                <div class="badge-list">
+                  <span class="tech-pill">Figma UI/UX</span>
+                  <span class="tech-pill">Python POO</span>
+                  <span class="tech-pill">Pygame</span>
+                </div>
+              </div>
+              <div class="project-card-links">
+                <a href="https://www.figma.com/design/AfkLuGa7LXcvQrXfyYhS69/PROJETO-MOTOFLEX?node-id=0-1&t=QsLuPHZq3dcBJcXh-1" target="_blank" rel="noopener noreferrer" id="motoflex-figma-link" class="link-inline">
+                  <i class="fa-brands fa-figma" aria-hidden="true"></i>
+                  <span>Protótipo MotoFlex</span>
+                </a>
+                <a href="https://github.com/fviniciussilva/jogo-super-Penalty-2026" target="_blank" rel="noopener noreferrer" id="pygame-repo-link" class="link-inline">
+                  <i class="fa-brands fa-github" aria-hidden="true"></i>
+                  <span>Super Penalty 2026</span>
+                </a>
+              </div>
+            </article>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         SEÇÃO 3: MATRIZ DE HABILIDADES (TECH STACK)
+         =================================================================== -->
+    <section id="habilidades" class="section section-divider">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Matriz de Competências</span>
+          <h2 class="section-title">Tech Stack &amp; Ferramentas</h2>
+          <p class="section-subtitle">
+            Tecnologias organizadas por domínio de atuação — aplicadas em sistemas reais em nuvem,
+            bancos de dados relacionais e automações inteligentes.
+          </p>
+        </div>
+
+        <div class="stack-grid">
+          <!-- Categoria 1: Back-End & Dados -->
+          <div class="glass-card stack-category reveal">
+            <div class="stack-cat-header">
+              <div class="icon-box" aria-hidden="true">
+                <i class="fa-solid fa-database"></i>
+              </div>
+              <div>
+                <h3 class="stack-cat-title">Back-End &amp; Dados</h3>
+                <p class="stack-cat-sub">Lógica de negócio, persistência relacional e APIs</p>
+              </div>
+            </div>
+            <div class="stack-items">
+              <span class="stack-badge"><i class="fa-brands fa-python" aria-hidden="true"></i> Python</span>
+              <span class="stack-badge"><i class="fa-solid fa-code" aria-hidden="true"></i> SQL</span>
+              <span class="stack-badge"><i class="fa-solid fa-server" aria-hidden="true"></i> PostgreSQL</span>
+              <span class="stack-badge"><i class="fa-solid fa-bolt" aria-hidden="true"></i> Supabase (Auth &amp; RLS)</span>
+              <span class="stack-badge"><i class="fa-brands fa-java" aria-hidden="true"></i> Java (POO)</span>
+              <span class="stack-badge"><i class="fa-solid fa-gears" aria-hidden="true"></i> FastAPI</span>
+              <span class="stack-badge"><i class="fa-solid fa-table" aria-hidden="true"></i> Pandas / OpenPyXL</span>
+            </div>
+          </div>
+
+          <!-- Categoria 2: Front-End & Interfaces -->
+          <div class="glass-card stack-category reveal">
+            <div class="stack-cat-header">
+              <div class="icon-box icon-box-emerald" aria-hidden="true">
+                <i class="fa-solid fa-desktop"></i>
+              </div>
+              <div>
+                <h3 class="stack-cat-title">Front-End &amp; Interfaces</h3>
+                <p class="stack-cat-sub">Dashboards de dados, páginas rápidas e responsividade</p>
+              </div>
+            </div>
+            <div class="stack-items">
+              <span class="stack-badge"><i class="fa-solid fa-chart-line" aria-hidden="true"></i> Streamlit</span>
+              <span class="stack-badge"><i class="fa-brands fa-html5" aria-hidden="true"></i> HTML5 Semântico</span>
+              <span class="stack-badge"><i class="fa-brands fa-css3-alt" aria-hidden="true"></i> CSS3 Moderno</span>
+              <span class="stack-badge"><i class="fa-brands fa-js" aria-hidden="true"></i> JavaScript (ES6+ / DOM)</span>
+              <span class="stack-badge"><i class="fa-brands fa-figma" aria-hidden="true"></i> UI/UX (Figma)</span>
+            </div>
+          </div>
+
+          <!-- Categoria 3: Infraestrutura, Redes & Ferramentas -->
+          <div class="glass-card stack-category reveal">
+            <div class="stack-cat-header">
+              <div class="icon-box" aria-hidden="true">
+                <i class="fa-solid fa-network-wired"></i>
+              </div>
+              <div>
+                <h3 class="stack-cat-title">Infraestrutura, Redes &amp; Ferramentas</h3>
+                <p class="stack-cat-sub">Versionamento, ambientes Linux, análise e deploy contínuo</p>
+              </div>
+            </div>
+            <div class="stack-items">
+              <span class="stack-badge"><i class="fa-brands fa-git-alt" aria-hidden="true"></i> Git</span>
+              <span class="stack-badge"><i class="fa-brands fa-github" aria-hidden="true"></i> GitHub</span>
+              <span class="stack-badge"><i class="fa-brands fa-linux" aria-hidden="true"></i> Linux (Terminal / VMs)</span>
+              <span class="stack-badge"><i class="fa-solid fa-radar" aria-hidden="true"></i> Nmap</span>
+              <span class="stack-badge"><i class="fa-solid fa-cloud-arrow-up" aria-hidden="true"></i> Vercel</span>
+              <span class="stack-badge"><i class="fa-brands fa-docker" aria-hidden="true"></i> Docker</span>
+              <span class="stack-badge"><i class="fa-solid fa-globe" aria-hidden="true"></i> Deploy em Nuvem &amp; DNS</span>
+            </div>
+          </div>
+
+          <!-- Categoria 4: IA & Automação -->
+          <div class="glass-card stack-category reveal">
+            <div class="stack-cat-header">
+              <div class="icon-box icon-box-emerald" aria-hidden="true">
+                <i class="fa-solid fa-wand-magic-sparkles"></i>
+              </div>
+              <div>
+                <h3 class="stack-cat-title">IA &amp; Automação</h3>
+                <p class="stack-cat-sub">Produtividade assistida, agentes autônomos e fluxos inteligentes</p>
+              </div>
+            </div>
+            <div class="stack-items">
+              <span class="stack-badge"><i class="fa-solid fa-brain" aria-hidden="true"></i> Integração de LLMs</span>
+              <span class="stack-badge"><i class="fa-solid fa-robot" aria-hidden="true"></i> Agentes Autônomos</span>
+              <span class="stack-badge"><i class="fa-solid fa-terminal" aria-hidden="true"></i> Engenharia de Prompt</span>
+              <span class="stack-badge"><i class="fa-solid fa-diagram-project" aria-hidden="true"></i> Automação de Fluxos</span>
+              <span class="stack-badge"><i class="fa-solid fa-microchip" aria-hidden="true"></i> Ollama / OpenRouter</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         SEÇÃO 4: FORMAÇÃO ACADÊMICA & CERTIFICAÇÕES
+         =================================================================== -->
+    <section id="formacao" class="section section-divider">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Base Acadêmica &amp; Certificações</span>
+          <h2 class="section-title">Formação &amp; Evolução Contínua</h2>
+          <p class="section-subtitle">
+            Fundamentação universitária em Engenharia de Software combinada com certificações práticas
+            e mais de uma década resolvendo problemas reais em campo.
+          </p>
+        </div>
+
+        <div class="education-grid">
+          <!-- Graduação ADS -->
+          <div class="glass-card edu-card reveal">
+            <div class="edu-header">
+              <div>
+                <span class="tech-pill tech-pill-cyan" style="margin-bottom: 0.65rem;">Em curso · 4º Semestre</span>
+                <h3 class="edu-degree">Análise e Desenvolvimento de Sistemas (ADS)</h3>
+                <p class="edu-school">Faculdade Anhanguera — Unidade Vila Mariana, São Paulo/SP (Conclusão: 2027)</p>
+              </div>
+              <div class="icon-box" aria-hidden="true">
+                <i class="fa-solid fa-graduation-cap"></i>
+              </div>
+            </div>
+
+            <p class="deliverable-desc">
+              Formação estruturada em arquitetura de sistemas, modelagem relacional, orientação a objetos e
+              computação em nuvem, mantendo repositório centralizado com projetos e laboratórios práticos.
+            </p>
+
+            <div class="discipline-list">
+              <div class="discipline-chip">
+                <i class="fa-brands fa-java" aria-hidden="true"></i>
+                <span>Orientação a Objetos (Java)</span>
+              </div>
+              <div class="discipline-chip">
+                <i class="fa-solid fa-network-wired" aria-hidden="true"></i>
+                <span>Sistemas Distribuídos</span>
+              </div>
+              <div class="discipline-chip">
+                <i class="fa-solid fa-sitemap" aria-hidden="true"></i>
+                <span>Engenharia de Software</span>
+              </div>
+              <div class="discipline-chip">
+                <i class="fa-solid fa-cloud" aria-hidden="true"></i>
+                <span>Computação em Nuvem</span>
+              </div>
+              <div class="discipline-chip">
+                <i class="fa-brands fa-js" aria-hidden="true"></i>
+                <span>Desenvolvimento JavaScript</span>
+              </div>
+              <div class="discipline-chip">
+                <i class="fa-solid fa-database" aria-hidden="true"></i>
+                <span>Modelagem de Dados &amp; SQL</span>
+              </div>
+            </div>
+
+            <a
+              href="https://github.com/fviniciussilva/GRADUACAO-ANALISE-DESENVOLVIMENTO-DE-SISTEMAS"
+              target="_blank"
+              rel="noopener noreferrer"
+              id="ads-repo-link"
+              class="link-inline"
+            >
+              <i class="fa-brands fa-github" aria-hidden="true"></i>
+              <span>Acessar Repositório Central da Graduação ADS</span>
+              <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
             </a>
-            
-            <!-- Mobile menu button -->
-            <button id="menu-btn" class="md:hidden text-2xl text-slate-300 hover:text-sky-400 transition-colors" aria-label="Abrir menu" aria-expanded="false">
-                <i class="fas fa-bars"></i>
-            </button>
-            
-            <!-- Mobile/desktop menu -->
-            <ul id="mobile-menu" class="hidden md:flex flex-col md:flex-row items-center md:space-x-8 space-y-5 md:space-y-0 text-sm font-medium text-slate-400 absolute md:static top-20 left-4 right-4 bg-[#11141f]/95 md:bg-transparent rounded-2xl p-6 md:p-0 shadow-2xl md:shadow-none border border-sky-500/10 backdrop-blur-md">
-                <li><a href="#sobre" class="hover:text-sky-400 transition-colors">SOBRE</a></li>
-                <li><a href="#historia" class="hover:text-sky-400 transition-colors">QUEM SOU</a></li>
-                <li><a href="#habilidades" class="hover:text-sky-400 transition-colors">COMPETÊNCIAS</a></li>
-                <li><a href="#projetos" class="hover:text-sky-400 transition-colors">PROJETOS</a></li>
-                <li><a href="#grade" class="hover:text-sky-400 transition-colors">FACULDADE</a></li>
-                <li><a href="#lab-academico" class="hover:text-sky-400 transition-colors">LAB ADS</a></li>
-                <li><a href="#contato" class="hover:text-sky-400 transition-colors">CONTATO</a></li>
-            </ul>
-        </nav>
-    </header>
+          </div>
 
-    <!-- ============================================================
-         MAIN CONTENT
-         ============================================================ -->
-    <main class="max-w-6xl mx-auto px-5 sm:px-6">
-
-        <!-- ============================================================
-             HERO — Identidade + resumo executivo
-             ============================================================ -->
-        <section id="sobre" class="min-h-screen flex flex-col lg:flex-row items-center justify-center pt-36 pb-16 gap-12 lg:gap-16 reveal">
-            <!-- Texto -->
-            <div class="flex-1 text-center lg:text-left reveal">
-                <!-- Eyebrow -->
-                <span class="fs-eyebrow inline-block text-sky-400 font-semibold uppercase tracking-[3px] mb-4">
-                    ADS · Python · Java · Cybersecurity
-                </span>
-
-                <!-- Nome -->
-                <h1 class="fs-hero font-extrabold leading-tight mb-6">
-                    Fernando
-                    <span class="gradient-text"> Vinícius </span>
-                </h1>
-
-                <!-- Subtítulo -->
-                <p class="fs-body text-slate-300 leading-relaxed max-w-2xl mb-10">
-                    Estudante de
-                    <strong class="text-slate-100">Análise e Desenvolvimento de Sistemas
-                        (4º semestre)</strong>
-                    na Anhanguera (Vila Mariana), certificado pelo
-                    <strong class="text-slate-100">Santander Open Academy — Python</strong>.
-                    Mais de 10 anos de experiência prática em manutenção de hardware,
-                    com uso diário de Python, Java POO, JavaScript DOM, Streamlit,
-                    Pygame e Google Cybersecurity em andamento.
-                </p>
-
-                <!-- Tags de posição -->
-                <div class="flex flex-wrap gap-2.5 mb-10 justify-center lg:justify-start">
-                    <span class="tech-tag">🎯 Dev Jr / Suporte N2 / N3 / Estágio TI</span>
-                    <span class="tech-tag border-emerald-500/40 text-emerald-300 bg-emerald-500/15">🐍 Python (Santander Academy · Concluído)</span>
-                    <span class="tech-tag">☕ Java POO</span>
-                    <span class="tech-tag">🌐 JavaScript DOM</span>
-                    <span class="tech-tag">🖥️ Hardware 10+ anos</span>
-                    <span class="tech-tag">🔐 Google Cybersecurity (Coursera)</span>
-                    <span class="tech-tag">🤖 Hermes Agent CLI</span>
-                </div>
-
-                <!-- CTAs -->
-                <div class="flex flex-wrap justify-center lg:justify-start gap-4 mb-12">
-                    <a href="#historia" class="btn-primary">
-                        <i class="fa-solid fa-user"></i>
-                        Quem Sou
-                    </a>
-                    <a href="#projetos" class="btn-primary">
-                        <i class="fa-solid fa-code"></i>
-                        Ver Projetos
-                    </a>
-                    <a href="curriculo_fernando.pdf" download class="btn-ghost">
-                        <i class="fa-solid fa-file-arrow-down"></i>
-                        Baixar Currículo
-                    </a>
-                </div>
-
-                <!-- Estatísticas -->
-                <div class="grid grid-cols-2 md:grid-cols-4 gap-4 mt-8">
-                    <div class="glass rounded-2xl p-5 flex flex-col justify-center text-center md:text-left min-h-[110px]">
-                        <h2 class="text-3xl md:text-4xl font-black text-sky-400">10+</h2>
-                        <p class="text-slate-400 text-xs mt-1.5">Anos em Hardware</p>
-                    </div>
-                    <div class="glass rounded-2xl p-5 flex flex-col justify-center text-center md:text-left min-h-[110px]">
-                        <h2 class="text-3xl md:text-4xl font-black text-sky-400">ADS</h2>
-                        <p class="text-slate-400 text-xs mt-1.5">4º sem. · Anhanguera</p>
-                    </div>
-                    <div class="glass rounded-2xl p-5 flex flex-col justify-center text-center md:text-left min-h-[110px]">
-                        <h2 class="text-3xl md:text-4xl font-black text-sky-400">4</h2>
-                        <p class="text-slate-400 text-xs mt-1.5">Linguagens foco</p>
-                    </div>
-                    <div class="glass rounded-2xl p-5 flex flex-col justify-center text-center md:text-left min-h-[110px]">
-                        <h2 class="text-xl md:text-2xl font-black text-sky-400 truncate">Git/GitHub</h2>
-                        <p class="text-slate-400 text-xs mt-1.5">IA + Vercel</p>
-                    </div>
-                </div>
+          <!-- Certificações -->
+          <div class="glass-card edu-card reveal">
+            <div class="edu-header">
+              <div>
+                <h3 class="edu-degree">Certificações &amp; Especializações</h3>
+                <p class="edu-school">Qualificações complementares verificáveis</p>
+              </div>
+              <div class="icon-box icon-box-emerald" aria-hidden="true">
+                <i class="fa-solid fa-award"></i>
+              </div>
             </div>
 
-            <!-- Avatar -->
-            <div class="flex-1 flex justify-center reveal">
-                <div class="relative">
-                    <div class="absolute inset-0 bg-sky-500/30 rounded-full blur-3xl opacity-20"></div>
-                    <img
-                        src="images/eu.png"
-                        alt="Fernando Vinícius — Desenvolvedor ADS"
-                        class="relative w-64 md:w-[350px] rounded-full border-2 border-sky-500/50 shadow-2xl"
-                        loading="eager"
-                    />
+            <div class="cert-stack">
+              <div class="cert-item">
+                <div class="cert-icon" aria-hidden="true">
+                  <i class="fa-brands fa-python"></i>
                 </div>
-            </div>
-        </section>
-
-        <!-- ============================================================
-             SEÇÃO "QUEM É O FERNANDO" — História & Resiliência
-             ============================================================ -->
-        <section id="historia" class="py-fluid reveal">
-            <div class="text-center mb-12">
-                <span class="fs-eyebrow text-violet-400 font-semibold uppercase tracking-[3px] block mb-3">
-                    A história por trás do código
-                </span>
-                <h2 class="fs-h2 font-bold text-slate-100">
-                    Quem é o Fernando
-                </h2>
-                <p class="fs-body text-slate-400 max-w-2xl mx-auto mt-3">
-                    A disciplina da rua, a garra de pai e a curiosidade técnica que vão além do teoria.
-                </p>
-            </div>
-
-            <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
-                <!-- Coluna esquerda: história -->
-                <div class="glass rounded-2xl p-6 sm:p-8 border border-sky-500/10 neon-glow">
-                    <div class="flex items-center gap-4 mb-6">
-                        <div class="w-12 h-12 rounded-xl bg-sky-500/15 flex items-center justify-center text-sky-400 flex-shrink-0">
-                            <i class="fas fa-life-ring text-xl"></i>
-                        </div>
-                        <div>
-                            <h3 class="text-lg font-bold text-slate-100">Disciplina & Garra</h3>
-                            <p class="text-sm text-slate-400">Pai, entregador e estudante — todos os dias</p>
-                        </div>
-                    </div>
-
-                    <p class="fs-body text-slate-300 leading-relaxed mb-6">
-                        Sou pai de família (esposa + 2 filhos), residente em Cambuci/Vila Buarque, SP.
-                        Concílio diariamente o trabalho na rua como entregador (iFood e logística própria)
-                        das 8h às 12h com a faculdade de ADS no turno da manhã
-                        das 08h20 às 10h00 na Anhanguera Vila Mariana.
-                    </p>
-
-                    <p class="fs-body text-slate-300 leading-relaxed mb-6">
-                        Essa rotina não é fácil — mas é justamente nela que monto minha disciplina.
-                        Aprendo na experimentação: formulando hipóteses, testando, identificando o erro,
-                        corrigindo e entregando a solução funcionando em produção.
-                        Essa postura de resolução prática eu levo para todo código que escrevo.
-                    </p>
-
-                    <!-- Skills highlights -->
-                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
-                        <div class="glass rounded-xl p-5 border border-sky-500/10">
-                            <div class="text-sky-400 mb-2">
-                                <i class="fas fa-tools text-lg"></i>
-                            </div>
-                            <h4 class="text-sm font-bold text-slate-100 mb-1">Hardware & Manutenção</h4>
-                            <p class="text-xs text-slate-400 leading-relaxed">10+ anos em reparo de placas, montagem, diagnóstico de bancada, smartphones e sistemas móveis. Experiência com Soluções SP.</p>
-                        </div>
-                        <div class="glass rounded-xl p-5 border border-sky-500/10">
-                            <div class="text-violet-400 mb-2">
-                                <i class="fas fa-video text-lg"></i>
-                            </div>
-                            <h4 class="text-sm font-bold text-slate-100 mb-1">Mídia & IA</h4>
-                            <p class="text-xs text-slate-400 leading-relaxed">Produção de vídeos de marketing com IA (Veo 3 + CapCut). Edição, coragem criativa e entrega rápida para clientes.</p>
-                        </div>
-                    </div>
-
-                    <!-- CTA interno -->
-                    <div class="mt-8 pt-5 border-t border-sky-500/10">
-                        <a href="#habilidades" class="btn-ghost text-sm inline-flex items-center gap-2">
-                            <i class="fa-solid fa-arrow-right"></i>
-                            Ver competências técnicas
-                        </a>
-                    </div>
+                <div>
+                  <h4 class="cert-title">Santander Open Academy — Python</h4>
+                  <p class="cert-meta">Concluído · Certificado Verificado</p>
+                  <p class="cert-desc">
+                    Estruturas de dados, lógica aplicada, modularização e automação de rotinas em Python.
+                  </p>
+                  <a href="certificado_python.pdf" target="_blank" rel="noopener noreferrer" id="python-cert-link" class="link-inline" style="margin-top: 0.45rem; font-size: 0.78rem;">
+                    <i class="fa-solid fa-file-pdf" aria-hidden="true"></i>
+                    <span>Visualizar Certificado (PDF)</span>
+                  </a>
                 </div>
+              </div>
 
-                <!-- Coluna direita: rotina -->
-                <div class="glass rounded-2xl p-6 sm:p-8 border border-violet-500/10 neon-glow">
-                    <div class="flex items-center gap-4 mb-6">
-                        <div class="w-12 h-12 rounded-xl bg-violet-500/15 flex items-center justify-center text-violet-400 flex-shrink-0">
-                            <i class="fas fa-clock text-xl"></i>
-                        </div>
-                        <div>
-                            <h3 class="text-lg font-bold text-slate-100">Rotina Real</h3>
-                            <p class="text-sm text-slate-400">Como eu organizo tempo e entrega</p>
-                        </div>
-                    </div>
-
-                    <!-- Timeline -->
-                    <div class="space-y-5">
-                        <div class="flex items-start gap-3.5">
-                            <div class="w-2.5 h-2.5 rounded-full bg-sky-400 mt-1.5 flex-shrink-0"></div>
-                            <div>
-                                <p class="text-sm font-semibold text-slate-100">08h20 – 10h00  |  Faculdade ADS</p>
-                                <p class="text-xs text-slate-400 mt-0.5">Anhanguera Vila Mariana — 4º semestre. Aula de manhã, matérias técnicas.</p>
-                            </div>
-                        </div>
-                        <div class="flex items-start gap-3.5">
-                            <div class="w-2.5 h-2.5 rounded-full bg-emerald-400 mt-1.5 flex-shrink-0"></div>
-                            <div>
-                                <p class="text-sm font-semibold text-slate-100">12h – 14h  |  Almoço & Descanso</p>
-                                <p class="text-xs text-slate-400 mt-0.5">Hora de recarregar. Família, refeição, reorganização do dia.</p>
-                            </div>
-                        </div>
-                        <div class="flex items-start gap-3.5">
-                            <div class="w-2.5 h-2.5 rounded-full bg-violet-400 mt-1.5 flex-shrink-0"></div>
-                            <div>
-                                <p class="text-sm font-semibold text-slate-100">14h – 18h  |  Entregas & Trabalho</p>
-                                <p class="text-xs text-slate-400 mt-0.5">iFood e entregas próprias. Experiência de rua, organização e resiliência.</p>
-                            </div>
-                        </div>
-                        <div class="flex items-start gap-3.5">
-                            <div class="w-2.5 h-2.5 rounded-full bg-pink-400 mt-1.5 flex-shrink-0"></div>
-                            <div>
-                                <p class="text-sm font-semibold text-slate-100">18h – 22h  |  Estudos & Código</p>
-                                <p class="text-xs text-slate-400 mt-0.5">Python, Java POO, JavaScript DOM, cybersecurity. Projetos, labs e Coursera.</p>
-                            </div>
-                        </div>
-                        <div class="flex items-start gap-3.5">
-                            <div class="w-2.5 h-2.5 rounded-full bg-sky-400 mt-1.5 flex-shrink-0"></div>
-                            <div>
-                                <p class="text-sm font-semibold text-slate-100">22h – 23h  |  Revisão & Planejamento</p>
-                                <p class="text-xs text-slate-400 mt-0.5">Git/GitHub, commits, planejamento do próximo dia. Descanso.</p>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- Frase de impacto -->
-                    <div class="mt-8 pt-5 border-t border-violet-500/10">
-                        <p class="text-sm text-slate-300 italic">
-                            <strong class="text-slate-100">"Não é sobre ter tempo — é sobre fazer tempo.
-                                Cada dia é uma decisão: entregar ou desistir. Eu escolho entregar."</strong>
-                        </p>
-                        <p class="text-xs text-slate-500 mt-2">— Fernando Vinícius</p>
-                    </div>
+              <div class="cert-item">
+                <div class="cert-icon" aria-hidden="true">
+                  <i class="fa-solid fa-shield-halved"></i>
                 </div>
+                <div>
+                  <h4 class="cert-title">Google Cybersecurity Professional Certificate</h4>
+                  <p class="cert-meta">Em andamento · Coursera</p>
+                  <p class="cert-desc">
+                    Defesa em profundidade, segurança de redes, Linux, SQL aplicado à análise de incidentes e SIEM.
+                  </p>
+                </div>
+              </div>
             </div>
-        </section>
+          </div>
+        </div>
+      </div>
+    </section>
 
-        <!-- ============================================================
-             SEÇÃO 1: COMPETÊNCIAS TÉCNICAS (6 pilares)
-             ============================================================ -->
-        <section id="habilidades" class="py-fluid reveal">
-            <div class="text-center mb-12">
-                <span class="fs-eyebrow text-sky-400 font-semibold uppercase tracking-[3px] block mb-3">
-                    O que eu entrego
-                </span>
-                <h2 class="fs-h2 font-bold text-slate-100">
-                    Competências Técnicas
-                </h2>
-                <p class="fs-body text-slate-400 max-w-xl mx-auto mt-3">
-                    Habilidades reais, aplicadas a projetos reais — não apenas teoria acadêmica.
-                </p>
+    <!-- ===================================================================
+         SEÇÃO 5: CONVERSÃO & CONTATO DIRETO
+         =================================================================== -->
+    <section id="contato" class="section section-divider">
+      <div class="container">
+        <div class="glass-card contact-box reveal">
+          <div>
+            <span class="section-eyebrow">Conexão Direta</span>
+            <h2 class="section-title">Vamos construir algo sólido juntos?</h2>
+            <p class="section-subtitle" style="margin-bottom: 1.5rem;">
+              Disponível em <strong>São Paulo - SP</strong> (presencial, híbrido ou remoto) para oportunidades como
+              <strong>Desenvolvedor Júnior / Estágio em TI</strong>, <strong>Automação &amp; Dados</strong>,
+              <strong>Suporte Técnico N2</strong> ou <strong>projetos freelance sob medida</strong>.
+            </p>
+
+            <div class="badge-list">
+              <span class="tech-pill tech-pill-emerald"><i class="fa-solid fa-check" aria-hidden="true"></i> Resposta rápida no WhatsApp</span>
+              <span class="tech-pill tech-pill-cyan"><i class="fa-solid fa-check" aria-hidden="true"></i> Portfólio em Produção</span>
+            </div>
+          </div>
+
+          <div class="contact-actions-grid">
+            <a
+              href="https://wa.me/5511939432371?text=Ol%C3%A1%20Fernando!%20Vi%20seu%20portf%C3%B3lio%20e%20gostaria%20de%20conversar."
+              target="_blank"
+              rel="noopener noreferrer"
+              id="contact-whatsapp-btn"
+              class="btn btn-primary"
+            >
+              <i class="fa-brands fa-whatsapp" aria-hidden="true"></i>
+              <span>Chamar no WhatsApp (11) 93943-2371</span>
+            </a>
+
+            <!-- Card de Copiar E-mail com Feedback Visual -->
+            <div class="email-copy-card">
+              <div class="email-address">
+                <i class="fa-regular fa-envelope" aria-hidden="true"></i>
+                <span>fv050795@gmail.com</span>
+              </div>
+              <button
+                type="button"
+                id="contact-copy-email-btn"
+                class="btn btn-secondary btn-sm js-copy-email"
+                data-email="fv050795@gmail.com"
+              >
+                <i class="fa-regular fa-copy" aria-hidden="true"></i>
+                <span class="js-copy-label">Copiar E-mail</span>
+              </button>
             </div>
 
-            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
-                <!-- Pilar 1: Python & Automação -->
-                <div class="skill-accent-python glass rounded-2xl p-7 border border-sky-500/10 neon-glow flex flex-col justify-between">
-                    <div>
-                        <div class="text-sky-400 mb-5">
-                            <i class="fab fa-python text-3xl"></i>
-                        </div>
-                        <h3 class="text-lg font-bold text-slate-100 mb-3">Python & Automação</h3>
-                        <p class="text-slate-400 text-sm leading-relaxed mb-6">
-                            Uso diário em projetos reais — scripts de automação, Flet (apps mobile),
-                            Streamlit (dashboards e bots), consumo de APIs. Certificação concluída no
-                            <strong class="text-emerald-300">Santander Open Academy — Python</strong>.
-                        </p>
-                    </div>
-                    <div class="flex flex-wrap gap-2 pt-2">
-                        <span class="tech-tag">Python</span>
-                        <span class="tech-tag border-emerald-500/30 text-emerald-300 bg-emerald-500/10">Santander Open Academy</span>
-                        <span class="tech-tag">Flet</span>
-                        <span class="tech-tag">Streamlit</span>
-                        <span class="tech-tag">APIs</span>
-                    </div>
-                </div>
-
-                <!-- Pilar 2: Java & POO -->
-                <div class="skill-accent-java glass rounded-2xl p-7 border border-sky-500/10 neon-glow flex flex-col justify-between">
-                    <div>
-                        <div class="text-yellow-500 mb-5">
-                            <i class="fab fa-java text-3xl"></i>
-                        </div>
-                        <h3 class="text-lg font-bold text-slate-100 mb-3">Java & POO</h3>
-                        <p class="text-slate-400 text-sm leading-relaxed mb-6">
-                            Programação Orientada a Objetos na faculdade — classes, objetos,
-                            encapsulamento, herança, polimorfismo. Projeto oo02 com validações de
-                            CPF/CNPJ. NetBeans + Java SE.
-                        </p>
-                    </div>
-                    <div class="flex flex-wrap gap-2 pt-2">
-                        <span class="tech-tag">Java</span>
-                        <span class="tech-tag">POO</span>
-                        <span class="tech-tag">NetBeans</span>
-                        <span class="tech-tag">CPF/CNPJ</span>
-                    </div>
-                </div>
-
-                <!-- Pilar 3: Web & Front-end -->
-                <div class="skill-accent-web glass rounded-2xl p-7 border border-sky-500/10 neon-glow flex flex-col justify-between">
-                    <div>
-                        <div class="text-sky-400 mb-5">
-                            <i class="fab fa-js text-3xl"></i>
-                        </div>
-                        <h3 class="text-lg font-bold text-slate-100 mb-3">Web & Front-end</h3>
-                        <p class="text-slate-400 text-sm leading-relaxed mb-6">
-                            HTML5 semântico, CSS3 moderno, Tailwind CSS com responsividade avançada
-                            (clamp() para tipografia fluida), JavaScript DOM interativo sem dependências pesadas.
-                        </p>
-                    </div>
-                    <div class="flex flex-wrap gap-2 pt-2">
-                        <span class="tech-tag">HTML5</span>
-                        <span class="tech-tag">CSS3</span>
-                        <span class="tech-tag">Tailwind CSS</span>
-                        <span class="tech-tag">JavaScript DOM</span>
-                    </div>
-                </div>
-
-                <!-- Pilar 4: Cybersecurity & Hardware -->
-                <div class="skill-accent-cyber glass rounded-2xl p-7 border border-sky-500/10 neon-glow flex flex-col justify-between">
-                    <div>
-                        <div class="text-violet-400 mb-5">
-                            <i class="fas fa-shield-halved text-3xl"></i>
-                        </div>
-                        <h3 class="text-lg font-bold text-slate-100 mb-3">Cybersecurity & Hardware</h3>
-                        <p class="text-slate-400 text-sm leading-relaxed mb-6">
-                            Formação no <strong class="text-violet-300">Google Cybersecurity Professional Certificate</strong>
-                            unida à vivência prática de 10+ anos em hardware, análise de firmware e suporte N2/N3.
-                        </p>
-                    </div>
-                    <div class="flex flex-wrap gap-2 pt-2">
-                        <span class="tech-tag">Google Cybersecurity</span>
-                        <span class="tech-tag">Firmware</span>
-                        <span class="tech-tag">Hardware 10+ anos</span>
-                    </div>
-                </div>
-
-                <!-- Pilar 5: Agentes de IA & CLI -->
-                <div class="skill-accent-ai glass rounded-2xl p-7 border border-sky-500/10 neon-glow flex flex-col justify-between">
-                    <div>
-                        <div class="text-pink-400 mb-5">
-                            <i class="fas fa-robot text-3xl"></i>
-                        </div>
-                        <h3 class="text-lg font-bold text-slate-100 mb-3">Agentes de IA & CLI</h3>
-                        <p class="text-slate-400 text-sm leading-relaxed mb-6">
-                            Orquestração do framework <strong class="text-pink-300">Hermes Agent via terminal</strong>
-                            para automação de ambiente, scaffolding de projetos e produtividade assistida por IA.
-                        </p>
-                    </div>
-                    <div class="flex flex-wrap gap-2 pt-2">
-                        <span class="tech-tag">Hermes Agent</span>
-                        <span class="tech-tag">CLI / Terminal</span>
-                        <span class="tech-tag">AI-Driven Dev</span>
-                    </div>
-                </div>
-
-                <!-- Pilar 6: Git, GitHub & Deploy -->
-                <div class="skill-accent-git glass rounded-2xl p-7 border border-sky-500/10 neon-glow flex flex-col justify-between">
-                    <div>
-                        <div class="text-sky-400 mb-5">
-                            <i class="fab fa-github text-3xl"></i>
-                        </div>
-                        <h3 class="text-lg font-bold text-slate-100 mb-3">Git, GitHub & Deploy</h3>
-                        <p class="text-slate-400 text-sm leading-relaxed mb-6">
-                            Versionamento diário com Git/GitHub — controle de branches, commits estruturados,
-                            deploy na Vercel e portfólio acadêmico organizado.
-                        </p>
-                    </div>
-                    <div class="flex flex-wrap gap-2 pt-2">
-                        <span class="tech-tag">Git</span>
-                        <span class="tech-tag">GitHub</span>
-                        <span class="tech-tag">Vercel</span>
-                        <span class="tech-tag">Deploy</span>
-                    </div>
-                </div>
+            <div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0.6rem;">
+              <a href="curriculo_fernando.pdf" download id="contact-cv-btn" class="btn btn-secondary btn-sm">
+                <i class="fa-solid fa-file-arrow-down" aria-hidden="true"></i>
+                <span>Baixar CV</span>
+              </a>
+              <a href="https://www.linkedin.com/in/fernando-vinicius-/" target="_blank" rel="noopener noreferrer" id="contact-linkedin-btn" class="btn btn-secondary btn-sm">
+                <i class="fa-brands fa-linkedin-in" aria-hidden="true"></i>
+                <span>LinkedIn</span>
+              </a>
+              <a href="https://github.com/fviniciussilva" target="_blank" rel="noopener noreferrer" id="contact-github-btn" class="btn btn-secondary btn-sm">
+                <i class="fa-brands fa-github" aria-hidden="true"></i>
+                <span>GitHub</span>
+              </a>
             </div>
+          </div>
+        </div>
+      </div>
+    </section>
 
-            <!-- Destaques de certificações -->
-            <div class="mt-10 grid grid-cols-1 md:grid-cols-2 gap-5">
-                <div class="glass rounded-2xl p-6 border border-emerald-500/30 bg-emerald-500/5 reveal flex items-center gap-4">
-                    <i class="fab fa-python text-4xl text-emerald-400 flex-shrink-0"></i>
-                    <div>
-                        <strong class="text-slate-100 text-base block">Santander Open Academy — Python</strong>
-                        <span class="text-xs text-emerald-300 font-semibold uppercase tracking-wider block my-1">
-                            <i class="fa-solid fa-circle-check mr-1"></i>Concluído (18/09/2026 · 8h)
-                        </span>
-                        <span class="text-xs text-slate-400">
-                            Aprofundamento na linguagem, estruturas de dados e resolução prática de problemas.
-                        </span>
-                    </div>
-                </div>
+  </main>
 
-                <div class="glass rounded-2xl p-6 border border-violet-500/20 bg-violet-500/5 reveal flex items-center gap-4">
-                    <i class="fab fa-certificate text-4xl text-violet-400 flex-shrink-0"></i>
-                    <div>
-                        <strong class="text-slate-100 text-base block">Google Cybersecurity Professional Certificate</strong>
-                        <span class="text-xs text-violet-300 font-semibold uppercase tracking-wider block my-1">
-                            Em andamento (Coursera)
-                        </span>
-                        <span class="text-xs text-slate-400">
-                            Complementando a formação em ADS com foco em segurança da informação e redes.
-                        </span>
-                    </div>
-                </div>
-            </div>
-        </section>
+  <!-- =====================================================================
+       RODAPÉ COM AÇÕES RÁPIDAS
+       ===================================================================== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-inner">
+        <div class="footer-copy">
+          <p><strong>Fernando Vinícius da Silva</strong> · São Paulo - SP</p>
+          <p>© <span id="current-year">2026</span> · Desenvolvedor de Software &amp; Automação</p>
+        </div>
 
-        <!-- ============================================================
-             SEÇÃO 2: PROJETOS EM DESTAQUE
-             ============================================================ -->
-        <section id="projetos" class="py-fluid reveal">
-            <div class="text-center mb-12">
-                <span class="fs-eyebrow text-sky-400 font-semibold uppercase tracking-[3px] block mb-3">
-                    O que foi criado
-                </span>
-                <h2 class="fs-h2 font-bold text-slate-100">
-                    Projetos em Destaque
-                </h2>
-                <p class="fs-body text-slate-400 max-w-xl mx-auto mt-3">
-                    Trabalhos reais — da inteligência de delivery a jogos em Python, prototipagem UI/UX e serviços de hardware.
-                </p>
-            </div>
+        <div class="footer-quick-links" aria-label="Ações rápidas no rodapé">
+          <a href="curriculo_fernando.pdf" download id="footer-cv-link" class="quick-chip">
+            <i class="fa-solid fa-file-arrow-down" aria-hidden="true"></i>
+            <span>Baixar CV</span>
+          </a>
+          <a href="https://www.linkedin.com/in/fernando-vinicius-/" target="_blank" rel="noopener noreferrer" id="footer-linkedin-link" class="quick-chip">
+            <i class="fa-brands fa-linkedin-in" aria-hidden="true"></i>
+            <span>LinkedIn</span>
+          </a>
+          <a href="https://github.com/fviniciussilva" target="_blank" rel="noopener noreferrer" id="footer-github-link" class="quick-chip">
+            <i class="fa-brands fa-github" aria-hidden="true"></i>
+            <span>GitHub</span>
+          </a>
+          <a href="https://wa.me/5511939432371" target="_blank" rel="noopener noreferrer" id="footer-whatsapp-link" class="quick-chip">
+            <i class="fa-brands fa-whatsapp" aria-hidden="true"></i>
+            <span>WhatsApp</span>
+          </a>
+          <button
+            type="button"
+            id="footer-copy-email-btn"
+            class="quick-chip js-copy-email"
+            data-email="fv050795@gmail.com"
+          >
+            <i class="fa-regular fa-copy" aria-hidden="true"></i>
+            <span class="js-copy-label">Copiar E-mail</span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </footer>
 
-            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-2 gap-8">
-                <!-- PROJETO 1 — MotoFlex -->
-                <article class="glass rounded-2xl overflow-hidden border border-sky-500/20 bg-[#11141f]/60 hover:border-sky-500/50 transition-all reveal col-span-1 sm:col-span-2 lg:col-span-1 flex flex-col">
-                    <div class="project-header">
-                        <i class="fa-solid fa-motorcycle text-6xl text-sky-400"></i>
-                    </div>
-                    <div class="p-7 flex flex-col flex-1">
-                        <span class="tech-tag w-fit text-sky-300 border-sky-500/30 bg-sky-500/10 mb-4">
-                            <i class="fa-brands fa-figma mr-1"></i> UI/UX · Figma · Prototipagem
-                        </span>
-                        <h3 class="text-xl font-bold text-slate-100 mb-2">MotoFlex — Gestão de Entregas</h3>
-                        <p class="text-slate-400 text-sm leading-relaxed mb-6">
-                            Protótipo interativo de alta fidelidade desenvolvido no Figma para otimização de rotas e gestão de entregas urbanas.
-                        </p>
-                        <p class="text-xs text-slate-500 mb-6 bg-[#07090e] rounded-lg p-3.5 border border-sky-500/10">
-                            <span class="text-sky-400 font-semibold">Técnico:</span> Wireframing, Prototipagem Interativa, UI/UX, Design System, Figma.
-                        </p>
-                        <div class="flex flex-wrap gap-4 mt-auto pt-2">
-                            <a href="https://www.figma.com/design/AfkLuGa7LXcvQrXfyYhS69/PROJETO-MOTOFLEX?node-id=0-1&t=QsLuPHZq3dcBJcXh-1" target="_blank" rel="noopener noreferrer" class="btn-ghost text-sm py-2.5 px-4 border-sky-500/50 text-sky-300 hover:bg-sky-500 hover:text-[#07090e]">
-                                <i class="fa-solid fa-arrow-up-right-from-square text-xs"></i> Ver no Figma
-                            </a>
-                            <a href="https://github.com/fviniciussilva/motoflex-ui-ux" target="_blank" rel="noopener noreferrer" class="text-sky-400 hover:text-sky-300 text-sm font-medium transition-colors inline-flex items-center gap-1.5 my-auto">
-                                <i class="fa-brands fa-github"></i> GitHub
-                            </a>
-                        </div>
-                    </div>
-                </article>
+  <!-- Toast Global para Feedback de Cópia -->
+  <div id="copy-toast" class="copy-toast" role="status" aria-live="polite">
+    <i class="fa-solid fa-circle-check" aria-hidden="true"></i>
+    <span id="copy-toast-text">E-mail copiado: fv050795@gmail.com</span>
+  </div>
 
-                <!-- PROJETO 2 — Solutech Bot / Açaí Flow -->
-                <article class="glass rounded-2xl overflow-hidden border border-emerald-500/10 bg-[#11141f]/60 hover:border-emerald-500/40 transition-all reveal flex flex-col">
-                    <div class="h-44 overflow-hidden">
-                        <img src="images/bot.png" alt="Solutech Bot — Central inteligente de delivery" class="w-full h-full object-cover" loading="lazy" />
-                    </div>
-                    <div class="p-7 flex flex-col flex-1">
-                        <span class="tech-tag w-fit text-emerald-300 border-emerald-500/30 bg-emerald-500/10 mb-4">
-                            <i class="fa-solid fa-robot mr-1"></i> Python · Streamlit · Flet
-                        </span>
-                        <h3 class="text-xl font-bold text-slate-100 mb-2">Solutech Bot / Açaí Flow</h3>
-                        <p class="text-slate-400 text-sm leading-relaxed mb-6">
-                            Central inteligente e app de delivery em Python com integração Pix dinâmico, catálogo e controle de pedidos.
-                        </p>
-                        <p class="text-xs text-slate-500 mb-6 bg-[#07090e] rounded-lg p-3.5 border border-sky-500/10">
-                            <span class="text-sky-400 font-semibold">Técnico:</span> Python, Streamlit, Flet, QR Code Pix EMV/CRC16.
-                        </p>
-                        <div class="flex flex-wrap gap-4 mt-auto pt-2">
-                            <a href="https://solucell-bot.streamlit.app/" target="_blank" rel="noopener noreferrer" class="btn-ghost text-sm py-2.5 px-4 border-emerald-500/50 text-emerald-300 hover:bg-emerald-500 hover:text-[#07090e]">
-                                <i class="fa-solid fa-arrow-up-right-from-square text-xs"></i> Acessar Bot
-                            </a>
-                            <a href="https://github.com/fviniciussilva/solutech-bot" target="_blank" rel="noopener noreferrer" class="text-emerald-400 hover:text-emerald-300 text-sm font-medium transition-colors inline-flex items-center gap-1.5 my-auto">
-                                <i class="fa-brands fa-github"></i> GitHub
-                            </a>
-                        </div>
-                    </div>
-                </article>
-
-                <!-- PROJETO 3 — Soluções SP -->
-                <article class="glass rounded-2xl overflow-hidden border border-sky-500/10 bg-[#11141f]/60 hover:border-sky-500/40 transition-all reveal flex flex-col">
-                    <div class="h-44 overflow-hidden">
-                        <img src="images/delivery.jpg" alt="Soluções SP — Serviços técnicos de hardware" class="w-full h-full object-cover opacity-85" loading="lazy" />
-                    </div>
-                    <div class="p-7 flex flex-col flex-1">
-                        <span class="tech-tag w-fit text-sky-300 border-sky-500/30 bg-sky-500/10 mb-4">
-                            <i class="fa-solid fa-store mr-1"></i> Site Comercial & UX
-                        </span>
-                        <h3 class="text-xl font-bold text-slate-100 mb-2">Soluções SP / Solucell SP</h3>
-                        <p class="text-slate-400 text-sm leading-relaxed mb-6">
-                            Ecossistema comercial para serviços de manutenção técnica de hardware, reparo de placas e smartphones.
-                        </p>
-                        <p class="text-xs text-slate-500 mb-6 bg-[#07090e] rounded-lg p-3.5 border border-sky-500/10">
-                            <span class="text-sky-400 font-semibold">Técnico:</span> HTML5, CSS3, JavaScript, UX/UI, Geolocalização.
-                        </p>
-                        <div class="flex flex-wrap gap-4 mt-auto pt-2">
-                            <a href="https://solucell-sp.vercel.app/" target="_blank" rel="noopener noreferrer" class="btn-ghost text-sm py-2.5 px-4">
-                                <i class="fa-solid fa-arrow-up-right-from-square text-xs"></i> Acessar Site
-                            </a>
-                            <a href="https://github.com/fviniciussilva/solucell-sp" target="_blank" rel="noopener noreferrer" class="text-sky-400 hover:text-sky-300 text-sm font-medium transition-colors inline-flex items-center gap-1.5 my-auto">
-                                <i class="fa-brands fa-github"></i> GitHub
-                            </a>
-                        </div>
-                    </div>
-                </article>
-
-                <!-- PROJETO 4 — Super Penalty 2026 -->
-                <article class="glass rounded-2xl overflow-hidden border border-violet-500/10 bg-[#11141f]/60 hover:border-violet-500/40 transition-all reveal flex flex-col">
-                    <div class="h-44 overflow-hidden">
-                        <img src="images/penalty.png" alt="Super Penalty 2026 — Jogo arcade em Python" class="w-full h-full object-cover opacity-85" loading="lazy" />
-                    </div>
-                    <div class="p-7 flex flex-col flex-1">
-                        <span class="tech-tag w-fit text-violet-300 border-violet-500/30 bg-violet-500/10 mb-4">
-                            <i class="fa-solid fa-gamepad mr-1"></i> Jogo em Python · Pygame
-                        </span>
-                        <h3 class="text-xl font-bold text-slate-100 mb-2">Super Penalty 2026 / Corrida Urbana</h3>
-                        <p class="text-slate-400 text-sm leading-relaxed mb-6">
-                            Jogo interativo em Python/Pygame com POO, controle de estados, detecção de colisões e animações.
-                        </p>
-                        <p class="text-xs text-slate-500 mb-6 bg-[#07090e] rounded-lg p-3.5 border border-sky-500/10">
-                            <span class="text-sky-400 font-semibold">Técnico:</span> Python, Pygame, POO, lógica de jogos e eventos.
-                        </p>
-                        <div class="flex flex-wrap gap-4 mt-auto pt-2">
-                            <a href="https://github.com/fviniciussilva/super-Penalty-2026/releases/tag/v1.0.0" target="_blank" rel="noopener noreferrer" class="btn-ghost text-sm py-2.5 px-4 border-violet-500/50 text-violet-300 hover:bg-violet-500 hover:text-[#07090e]">
-                                <i class="fa-solid fa-download"></i> Executável
-                            </a>
-                            <a href="https://github.com/fviniciussilva/super-Penalty-2026" target="_blank" rel="noopener noreferrer" class="text-violet-400 hover:text-violet-300 text-sm font-medium transition-colors inline-flex items-center gap-1.5 my-auto">
-                                <i class="fa-brands fa-github"></i> Código Fonte
-                            </a>
-                        </div>
-                    </div>
-                </article>
-            </div>
-        </section>
-
-        <!-- ============================================================
-             SEÇÃO 3: GRADE CURRICULAR (4º SEMESTRE ADS)
-             ============================================================ -->
-        <section id="grade" class="py-fluid reveal">
-            <div class="text-center mb-12">
-                <span class="fs-eyebrow text-violet-400 font-semibold uppercase tracking-[3px] block mb-3">
-                    Faculdade · ADS 4º Semestre
-                </span>
-                <h2 class="fs-h2 font-bold text-slate-100">
-                    Grade Curricular
-                </h2>
-                <p class="fs-body text-slate-400 max-w-xl mx-auto mt-3">
-                    Anhanguera Vila Mariana — turno da manhã (08h20–10h00).
-                </p>
-            </div>
-
-            <div class="glass rounded-2xl p-6 sm:p-8 border border-sky-500/10 neon-glow">
-                <div class="flex items-center gap-4 mb-8">
-                    <div class="w-12 h-12 rounded-xl bg-sky-500/15 flex items-center justify-center text-sky-400 flex-shrink-0">
-                        <i class="fas fa-graduation-cap text-xl"></i>
-                    </div>
-                    <div>
-                        <h3 class="text-lg font-bold text-slate-100">4º Semestre — Anhanguera (Vila Mariana)</h3>
-                        <p class="text-sm text-slate-400">Turno: 08h20–10h00 | Segunda a Sexta</p>
-                    </div>
-                </div>
-
-                <div class="space-y-4">
-                    <!-- Sistemas Distribuídos -->
-                    <div class="schedule-row">
-                        <div class="schedule-badge glass p-4 flex items-center gap-3">
-                            <i class="fas fa-network-wired text-sky-400 text-lg w-6 text-center"></i>
-                            <div>
-                                <h4 class="text-sm font-bold text-slate-100">Sistemas Distribuídos</h4>
-                                <p class="text-[11px] text-slate-400">Segunda · 08h20–10h00</p>
-                            </div>
-                        </div>
-                        <div class="schedule-desc">
-                            Arquiteturas distribuídas, concorrência, tolerância a falhas e comunicação entre processos em rede.
-                        </div>
-                    </div>
-
-                    <!-- Orientação a Objetos (Java) -->
-                    <div class="schedule-row">
-                        <div class="schedule-badge glass p-4 flex items-center gap-3">
-                            <i class="fab fa-java text-yellow-500 text-lg w-6 text-center"></i>
-                            <div>
-                                <h4 class="text-sm font-bold text-slate-100">Orientação a Objetos</h4>
-                                <p class="text-[11px] text-slate-400">Terça · 08h20–10h00</p>
-                            </div>
-                        </div>
-                        <div class="schedule-desc">
-                            POO com Java — classes, objetos, encapsulamento, herança, polimorfismo e validações práticas (oo02).
-                        </div>
-                    </div>
-
-                    <!-- Engenharia de Software -->
-                    <div class="schedule-row">
-                        <div class="schedule-badge glass p-4 flex items-center gap-3">
-                            <i class="fas fa-flask text-emerald-400 text-lg w-6 text-center"></i>
-                            <div>
-                                <h4 class="text-sm font-bold text-slate-100">Engenharia de Software</h4>
-                                <p class="text-[11px] text-slate-400">Quarta · 08h20–10h00</p>
-                            </div>
-                        </div>
-                        <div class="schedule-desc">
-                            Ciclo de vida de desenvolvimento, metodologias ágeis, modelagem, qualidade e documentação de software.
-                        </div>
-                    </div>
-
-                    <!-- JavaScript -->
-                    <div class="schedule-row">
-                        <div class="schedule-badge glass p-4 flex items-center gap-3">
-                            <i class="fab fa-js text-pink-400 text-lg w-6 text-center"></i>
-                            <div>
-                                <h4 class="text-sm font-bold text-slate-100">JavaScript</h4>
-                                <p class="text-[11px] text-slate-400">Quinta · 08h20–10h00</p>
-                            </div>
-                        </div>
-                        <div class="schedule-desc">
-                            JavaScript moderno — manipulação do DOM, eventos, requisições dinâmicas, APIs e assincronia.
-                        </div>
-                    </div>
-
-                    <!-- Computação em Nuvem -->
-                    <div class="schedule-row">
-                        <div class="schedule-badge glass p-4 flex items-center gap-3">
-                            <i class="fas fa-cloud text-violet-400 text-lg w-6 text-center"></i>
-                            <div>
-                                <h4 class="text-sm font-bold text-slate-100">Computação em Nuvem</h4>
-                                <p class="text-[11px] text-slate-400">Sexta · 08h20–10h00</p>
-                            </div>
-                        </div>
-                        <div class="schedule-desc">
-                            Conceitos de cloud computing — infraestrutura (IaaS, PaaS, SaaS), deploy na Vercel e arquiteturas de nuvem.
-                        </div>
-                    </div>
-                </div>
-
-                <!-- CTA -->
-                <div class="mt-8 pt-5 border-t border-sky-500/10 flex flex-wrap items-center justify-between gap-4">
-                    <a href="#lab-academico" class="btn-ghost text-sm inline-flex items-center gap-2">
-                        <i class="fa-solid fa-flask"></i> Laboratório de Algoritmos & POO
-                    </a>
-                    <span class="text-xs text-slate-400 flex items-center gap-1.5">
-                        <i class="fa-regular fa-clock"></i> Matérias atualizadas semanalmente
-                    </span>
-                </div>
-            </div>
-        </section>
-
-        <!-- ============================================================
-             SEÇÃO 4: LABORATÓRIO ACADÊMICO
-             ============================================================ -->
-        <section id="lab-academico" class="py-fluid reveal">
-            <div class="text-center mb-12">
-                <span class="fs-eyebrow text-violet-400 font-semibold uppercase tracking-[3px] block mb-3">
-                    Faculdade · Laboratório
-                </span>
-                <h2 class="fs-h2 font-bold text-slate-100">
-                    Laboratório Acadêmico & Estudos
-                </h2>
-                <p class="fs-body text-slate-400 max-w-xl mx-auto mt-3">
-                    Repositório central da Graduação em ADS e laboratórios práticos.
-                </p>
-            </div>
-
-            <div class="glass rounded-2xl p-6 sm:p-8 border border-violet-500/20 neon-glow">
-                <div class="flex flex-wrap items-center justify-between gap-6 mb-8">
-                    <div class="flex items-center gap-4">
-                        <div class="w-14 h-14 rounded-xl bg-violet-500/15 flex items-center justify-center text-violet-400 border border-violet-500/20 flex-shrink-0">
-                            <i class="fas fa-graduation-cap text-2xl"></i>
-                        </div>
-                        <div>
-                            <h3 class="text-xl font-bold text-slate-100">Repositório Mãe — Graduação ADS</h3>
-                            <p class="text-sm text-slate-400">Centralização de disciplinas e projetos práticos do 1º ao 4º semestre.</p>
-                        </div>
-                    </div>
-                    <a href="https://github.com/fviniciussilva/GRADUACAO-ANALISE-DESENVOLVIMENTO-DE-SISTEMAS" target="_blank" rel="noopener noreferrer" class="btn-ghost text-sm py-2.5 px-5 border-violet-500/50 text-violet-300 hover:bg-violet-500 hover:text-[#07090e]">
-                        <i class="fa-brands fa-github"></i> Ver Graduação ADS
-                    </a>
-                </div>
-
-                <div class="grid grid-cols-1 sm:grid-cols-3 gap-5">
-                    <!-- Java POO -->
-                    <div class="glass rounded-xl p-5 border border-sky-500/10">
-                        <div class="flex items-center gap-2 text-sky-300 mb-3">
-                            <i class="fab fa-java text-xl"></i>
-                            <span class="font-semibold text-sm uppercase tracking-wider">Java · POO</span>
-                        </div>
-                        <p class="text-slate-400 text-xs leading-relaxed mb-4">
-                            Projetos de Orientação a Objetos — classes, herança e validações (oo02).
-                        </p>
-                        <a href="https://github.com/fviniciussilva/lab-algoritmos-poo/tree/main/java-poo" target="_blank" rel="noopener noreferrer" class="text-sky-400 hover:text-sky-300 text-xs font-medium transition-colors inline-flex items-center gap-1">
-                            <i class="fa-solid fa-folder-open"></i> java-poo/ →
-                        </a>
-                    </div>
-                    <!-- Python -->
-                    <div class="glass rounded-xl p-5 border border-emerald-500/10">
-                        <div class="flex items-center gap-2 text-emerald-300 mb-3">
-                            <i class="fab fa-python text-xl"></i>
-                            <span class="font-semibold text-sm uppercase tracking-wider">Python</span>
-                        </div>
-                        <p class="text-slate-400 text-xs leading-relaxed mb-4">
-                            Scripts, automações CLI e exercícios de lógica aplicada.
-                        </p>
-                        <a href="https://github.com/fviniciussilva/lab-algoritmos-poo/tree/main/python" target="_blank" rel="noopener noreferrer" class="text-emerald-400 hover:text-emerald-300 text-xs font-medium transition-colors inline-flex items-center gap-1">
-                            <i class="fa-solid fa-folder-open"></i> python/ →
-                        </a>
-                    </div>
-                    <!-- JavaScript -->
-                    <div class="glass rounded-xl p-5 border border-pink-500/10">
-                        <div class="flex items-center gap-2 text-pink-300 mb-3">
-                            <i class="fab fa-js text-xl"></i>
-                            <span class="font-semibold text-sm uppercase tracking-wider">JavaScript</span>
-                        </div>
-                        <p class="text-slate-400 text-xs leading-relaxed mb-4">
-                            Manipulação do DOM, manipulação de eventos e interfaces interativas.
-                        </p>
-                        <a href="https://github.com/fviniciussilva/lab-algoritmos-poo/tree/main/javascript" target="_blank" rel="noopener noreferrer" class="text-pink-400 hover:text-pink-300 text-xs font-medium transition-colors inline-flex items-center gap-1">
-                            <i class="fa-solid fa-folder-open"></i> js-dom/ →
-                        </a>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- ============================================================
-             SEÇÃO 5: CONTATO & CTA
-             ============================================================ -->
-        <section id="contato" class="py-fluid reveal">
-            <div class="glass rounded-2xl border border-sky-500/10 bg-[#11141f]/60 p-8 sm:p-12 text-center">
-                <span class="fs-eyebrow text-sky-400 font-semibold uppercase tracking-[3px] block mb-3">
-                    Conectando
-                </span>
-
-                <h2 class="fs-h2 font-bold text-slate-100 mb-4">
-                    Vamos conversar?
-                </h2>
-
-                <p class="text-slate-400 max-w-xl mx-auto mb-10 fs-body">
-                    Aberto a oportunidades em
-                    <strong class="text-slate-200">Desenvolvimento Júnior</strong>,
-                    <strong class="text-slate-200">Suporte N2 / N3</strong> e
-                    <strong class="text-slate-200">Estágio em TI/ADS</strong>.
-                </p>
-
-                <!-- Botões de ação -->
-                <div class="flex flex-wrap justify-center gap-4 mb-10">
-                    <a href="#projetos" class="btn-primary">
-                        <i class="fa-solid fa-code"></i> Ver Projetos
-                    </a>
-                    <a href="https://wa.me/5511939432371" target="_blank" rel="noopener noreferrer" class="btn-primary" style="background: #25D366; color: #fff;">
-                        <i class="fab fa-whatsapp"></i> WhatsApp
-                    </a>
-                    <a href="curriculo_fernando.pdf" download class="btn-ghost">
-                        <i class="fa-solid fa-file-arrow-down"></i> Baixar Currículo
-                    </a>
-                </div>
-
-                <!-- Ícones de redes -->
-                <div class="flex flex-wrap justify-center gap-5 text-xl">
-                    <a href="mailto:fv050795@gmail.com" aria-label="E-mail" class="w-12 h-12 flex items-center justify-center rounded-xl bg-sky-500/10 border border-sky-500/20 hover:border-sky-400 hover:text-sky-300 transition-all">
-                        <i class="fas fa-envelope"></i>
-                    </a>
-                    <a href="https://www.linkedin.com/in/fernando-vinicius-/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" class="w-12 h-12 flex items-center justify-center rounded-xl bg-sky-500/10 border border-sky-500/20 hover:border-sky-400 hover:text-sky-300 transition-all">
-                        <i class="fab fa-linkedin-in"></i>
-                    </a>
-                    <a href="https://github.com/fviniciussilva" target="_blank" rel="noopener noreferrer" aria-label="GitHub" class="w-12 h-12 flex items-center justify-center rounded-xl bg-emerald-500/10 border border-emerald-500/20 hover:border-emerald-400 hover:text-emerald-300 transition-all">
-                        <i class="fab fa-github"></i>
-                    </a>
-                </div>
-            </div>
-        </section>
-
-    </main>
-
-    <!-- RODAPÉ -->
-    <footer class="py-10 border-t border-sky-500/10 text-center text-slate-400 text-sm">
-        <p>© 2026 Fernando Vinícius da Silva</p>
-    </footer>
-
-    <!-- Script -->
-    <script src="script.js"></script>
+  <!-- Script Principal -->
+  <script src="script.js"></script>
 </body>
 </html>
