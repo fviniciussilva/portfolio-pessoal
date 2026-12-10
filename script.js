@@ -281,7 +281,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
     const ctx = canvas.getContext("2d");
     if (ctx) {
-      const chars = "PYTHONSQLFASTAPI{}[]()<>/01λ*+";
+      const chars = "SUPORTETI01{}[]()<>/+*FV";
       const fontSize = 14;
       let width = 0;
       let height = 0;
@@ -339,7 +339,7 @@ document.addEventListener("DOMContentLoaded", () => {
     }
 
     // 7.4 Efeitos ao clicar: Ripple nos botões/cards + partículas de código
-    const sparkTokens = ["{}", "/>", "01", "λ", "py", "sql"];
+    const sparkTokens = ["TI", "01", "OK", "{}", "/>", "FV"];
 
     document.addEventListener("click", (event) => {
       const targetEl = event.target.closest(".btn, .quick-chip, .glass-card");
